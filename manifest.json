@@ -1,0 +1,33 @@
+{
+  "id": "626-pantry-app",
+  "short_name": "626 Pantry",
+  "name": "626 Pantry",
+  "description": "Experiment 626 Meal Planner & Pantry Manager",
+  "icons": [
+    {
+      "src": "./logo-icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "any"
+}
